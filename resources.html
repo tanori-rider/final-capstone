@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Resources | Phoenix Public Safety Accountability Hub</title>
+    <link rel="stylesheet" href="css/capstone.css" />
+    <script src="js/navigation.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <a class="brand" href="index.html"
+        >Phoenix Public Safety Accountability Hub</a
+      >
+      <nav aria-label="Primary navigation">
+        <button
+          class="menu-button"
+          type="button"
+          aria-controls="primary-nav"
+          aria-expanded="false"
+          hidden
+        >
+          Menu
+        </button>
+        <ul class="nav-list" id="primary-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resources.html" aria-current="page">Resources</a></li>
+          <li><a href="outcomes.html">Outcomes</a></li>
+          <li><a href="voices.html">Community Voices</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="card">
+        <h2>Community Safety Resources</h2>
+        <p>
+          Access cooling centers, behavioral health support, crisis lines, and
+          community meetings related to Phoenix public safety accountability.
+        </p>
+      </section>
+
+      <section class="card callout">
+        <form action="" method="get" novalidate>
+          <fieldset>
+            <legend>Request Community Resources</legend>
+            <div>
+              <label for="contact_name">Contact full name (required)</label>
+              <input
+                type="text"
+                id="contact_name"
+                name="contact_name"
+                required
+                maxlength="60"
+              />
+            </div>
+            <div>
+              <label for="email">Contact email address (required)</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+            <div>
+              <label for="service_type"
+                >Primary service needed (required)</label
+              >
+              <select id="service_type" name="service_type" required>
+                <option value="">Select a service</option>
+                <option value="heat-relief">
+                  Cooling center / heat relief
+                </option>
+                <option value="behavioral-health">
+                  Behavioral health support
+                </option>
+                <option value="crisis-line">Crisis line</option>
+                <option value="community-meetings">
+                  Community accountability meetings
+                </option>
+              </select>
+            </div>
+            <div>
+              <label for="zip_code">Phoenix ZIP code (required)</label>
+              <select id="zip_code" name="zip_code" required>
+                <option value="">Select ZIP</option>
+                <option value="85003">85003 — Downtown</option>
+                <option value="85004">85004 — Central City</option>
+                <option value="85006">85006 — Garfield</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary">
+              Submit Request
+            </button>
+          </fieldset>
+        </form>
+        <p
+          class="error-message"
+          id="form-error"
+          role="alert"
+          aria-live="polite"
+        ></p>
+      </section>
+    </main>
+    <footer><p>&copy; 2026 Phoenix Public Safety Accountability Hub</p></footer>
+  </body>
+</html>
