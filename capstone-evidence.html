@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>GIT 337 Capstone Evidence</title>
+    <link rel="stylesheet" href="evidence.css" />
+</head>
+
+<body>
+    <header>
+        <h1>GIT 337 Final Capstone Evidence</h1>
+        <p>
+            Replace every bracketed prompt. Keep this concise and export it as one
+            PDF for Canvas.
+        </p>
+    </header>
+    <main>
+        <section>
+            <h2>1. Project and URLs</h2>
+            <dl>
+                <dt>
+                    Attention Phoenix residents, community advocates, city council
+                    members, and public safety officials.
+                </dt>
+                <dd>
+                    The Phoenix Public Safety Accountability Hub is designed to provide
+                    a hub for information and resources related to public safety
+                    accountability in Phoenix. On this site, you can find information
+                    about community safety resources, outcomes of public safety
+                    initiatives, and the latest news and updates related to public
+                    safety. There is also a section for community voices, intended to
+                    serve as a forum for residents to share their experiences and
+                    dispute public safety policies with city officials.
+                </dd>
+                <dt>Priority Tasks</dt>
+                <dd>
+                    1. Compare spending on Public Surveillance vs. Community Investment
+                    and Outcomes
+                </dd>
+                <dd>2. Access safety resources and information</dd>
+                <dd>3. Read the narrative</dd>
+                <dt>Pages</dt>
+                <dd>Home</dd>
+                <dd>Resources</dd>
+                <dd>Outcomes</dd>
+                <dd>Voices</dd>
+                <dt>Repository</dt>
+                <dd>https://github.com/tanori-rider/capstone</dd>
+                <dt>Published site</dt>
+                <dd>https://tanori-rider.github.io/capstone/</dd>
+                <dt>Code defense</dt>
+                <dd>[URL or live-defense statement]</dd>
+            </dl>
+        </section>
+        <section>
+            <h2>2. Concise Requirement Map</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Requirement</th>
+                        <th>Location</th>
+                        <th>Purpose</th>
+                        <th>Reuse decision</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Semantic Structure &amp; Landmarks</td>
+                        <td>
+                            All Pages: &lt;header&gt;, &lt;nav&gt;, &lt;main&gt;,
+                            &lt;footer&gt;
+                        </td>
+                        <td>
+                            Accessible navigation and content organization for screen
+                            readers.
+                        </td>
+                        <td>Adapted from Modules 1-6</td>
+                    </tr>
+                    <tr>
+                        <td>Design System</td>
+                        <td>css/capstone.css</td>
+                        <td>Shared visual styling across all pages</td>
+                        <td>Adapted from Modules 1-6</td>
+                    </tr>
+                    <tr>
+                        <td>Navigation</td>
+                        <td>All Pages: + js/navigation.js</td>
+                        <td>Mobile-first, and keyboard accessible nav</td>
+                        <td>Adapted from Module 5</td>
+                    </tr>
+                    <tr>
+                        <td>Figure &amp; Caption</td>
+                        <td>Home (svg/feature.svg), Outcomes (svg/chart.svg)</td>
+                        <td>Visual evidence for the policing narrative and debate</td>
+                        <td>Adapted from Module 4 / Created</td>
+                    </tr>
+                    <tr>
+                        <td>Data Table</td>
+                        <td>Outcomes page</td>
+                        <td>
+                            Compare spending on Public Surveillance vs. Community Investment
+                            and Outcomes
+                        </td>
+                        <td>New policing data</td>
+                    </tr>
+                    <tr>
+                        <td>Form</td>
+                        <td>Resources page</td>
+                        <td>Request safety resources</td>
+                        <td>Adapted from Module 3</td>
+                    </tr>
+                    <tr>
+                        <td>SVG</td>
+                        <td>svg/feature.svg, svg/portrait.svg</td>
+                        <td>Original graphics for visual representation</td>
+                        <td>Adapted from Module 4</td>
+                    </tr>
+                    <tr>
+                        <td>Positioning &amp; Layering</td>
+                        <td>Voices pages (badge, shape-outside)</td>
+                        <td>Visual Hierarchy</td>
+                        <td>Adapted from Module 4</td>
+                    </tr>
+                    <tr>
+                        <td>Effects, Motion &amp; Reduced Motion</td>
+                        <td>Voices &amp; Home</td>
+                        <td>Purposeful enhancement with reduced motion fallback</td>
+                        <td>Adapted from Module 6</td>
+                    </tr>
+                    <tr>
+                        <td>Testing &amp; Documentation</td>
+                        <td>capstone-evidence.html</td>
+                        <td>Evidence of testing and documentation for the capstone</td>
+                        <td>New</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>
+                Add enough rows to locate semantic structure, the design system,
+                figure, table, form, SVG, navigation/layout, positioning/layering,
+                shape, effect/motion, testing, and documentation.
+            </p>
+        </section>
+        <section>
+            <h2>3. Focused Release Check</h2>
+            <ul>
+                <li>HTML and CSS validation: [result]</li>
+                <li>Published links and assets: [result]</li>
+                <li>320 CSS pixels and 200% zoom: [result]</li>
+                <li>Keyboard and visible focus: [result]</li>
+                <li>Form labels, constraints, errors, and recovery: [result]</li>
+                <li>Reduced motion and JavaScript unavailable: [result]</li>
+                <li>Two current browsers: [result]</li>
+            </ul>
+        </section>
+        <section>
+            <h2>4. Three Findings and Repairs</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Finding and condition</th>
+                        <th>Impact</th>
+                        <th>Repair</th>
+                        <th>Exact retest and result</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            Resources page form submits without showing an error message
+                            when required fields (e.g., ZIP code) are empty.
+                        </td>
+                        <td>
+                            Users attempting to request safety resources, nothing happens
+                            when form appears to be submitted.
+                        </td>
+                        <td>
+                            Added <code>required</code> to the ZIP code field, along with
+                            all other required inputs. Then, added
+                            <code>
+                                &lt;p id="form-error" class="error-message"
+                                role="alert"&gt;&lt/p&gt;</code>
+                            below the form and linked via
+                            <code>aria-describedby</code> to the form, on each required
+                            input.
+                        </td>
+                        <td>
+                            Repeated the condition by submitting the form with empty
+                            required fields (ZIP and email). Browser blocked submission and
+                            announced the missing required fields error. The custom error
+                            message appears as <code>#form-error</code>. Retest: Pass.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            Home page figure (<code>feature.svg</code>) had no description
+                            for screen readers, resulting in the user hearing "image" or the
+                            file name.
+                        </td>
+                        <td>
+                            Screen reader reliant users cannot understand the content or
+                            purpose of the figure comparing surveillance spending vs.
+                            community investment.
+                        </td>
+                        <td>
+                            Added a descriptive <code>alt</code> attribute:
+                            <code>alt="Diagram contrasting spending on police surveillance
+                                technologies with community investments such as housing
+                                soulutions, youth programs, and behavioral healthcare."</code>
+                        </td>
+                        <td>
+                            Retested with a screen reader. The figure is now announced with
+                            the descriptive alt text. Retest: Pass.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            Navigation hamburger button not visible with JavaScript disabled
+                            on narrow screens, making it impossible to access the menu.
+                        </td>
+                        <td>
+                            Users with JS blocked or disabled cannot navigate the site on
+                            mobile devices.
+                        </td>
+                        <td>
+                            Kept button <code>hidden</code> in HTML. JS reveals the button
+                            and toggles the menu. Thanks to progressive enhancement from
+                            Module 5, users without JS see the full navigation menu
+                            horizontally stacked at all widths.
+                        </td>
+                        <td>
+                            Disabled JS in DevTools, then loaded the page at 320px width.
+                            All four nav links are visible and clickable without the button.
+                            Retest: Pass.
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section>
+            <h2>5. Screenshots</h2>
+            <p>
+                <strong>Screenshot 1: Home Page - navigation hub with feature figure in
+                    desktop view.
+                </strong>
+            </p>
+            <p>
+                <strong>Screenshot 2: Outcomes Page - accessible data table comparing
+                    police tech spending vs. community outcomes.
+                </strong>
+            </p>
+        </section>
+        <section>
+            <h2>6. Sources, Assets, and AI</h2>
+            <p><strong>MDN/official sources:</strong></p>
+            <ul>
+                <li>
+                    <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">MDN HTML</a>
+                </li>
+                <li>
+                    <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">MDN CSS</a>
+                </li>
+                <li>
+                    <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion">MDN
+                        prefers-reduced-motion</a>
+                </li>
+                <li>
+                    <a href="https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA">MDN ARIA</a>
+                </li>
+            </ul>
+            <p><strong>Assets and licenses:</strong></p>
+            <ul>
+                <li>
+                    <strong>feature.svg</strong> and <strong>portrait.svg</strong>:
+                    Rider Tanori, GIT 337 Module 4 (2026), original provided SVGs.
+                </li>
+                <li>
+                    <strong>chart.svg</strong>: Rider Tanori, new SVG depicting police
+                    tech spending vs. community outcomes (FY 2023–2025).
+                </li>
+                <li>
+                    Data source: City of Phoenix Adopted Budgets FY2023–2025; Police
+                    Dept Crime Reduction Plan 2024; phoenixopendata.com (public
+                    municipal data).
+                </li>
+            </ul>
+            <p>
+                <strong>AI disclosure:</strong> AI tools (Github Copilot) were used to
+                identify syntax errors and suggest debugging strategies. All
+                integration decisions, content, final code, and verification were
+                independently reviewed and performed by me. No AI-written script was
+                used for the code defense.
+            </p>
+        </section>
+    </main>
+</body>
+
+</html>
