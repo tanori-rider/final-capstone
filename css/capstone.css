@@ -341,3 +341,44 @@ main {
         display: none;
     }
 }
+/* Floated portrait (Community Voices) */
+.float-portrait {
+    float: right;
+    margin: 0 0 1rem 1rem;
+    max-width: 40%;
+    border-radius: 0.5rem;
+}
+
+/* Respect reduced-motion preference */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* Responsive data table: horizontal scroll region on narrow screens */
+.table-scroll {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    max-width: 100%;
+    border: 1px solid var(--color-border);
+    border-radius: 0.5rem;
+    background: var(--color-surface);
+}
+
+.table-scroll table {
+    border: none;
+    border-radius: 0;
+    width: 100%;
+    min-width: 36rem;
+}
+
+.table-scroll:focus {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 2px;
+}

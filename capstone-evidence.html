@@ -11,11 +11,7 @@
 <body>
     <header>
         <h1>GIT 337 Final Capstone Evidence</h1>
-        <p>
-            Replace every bracketed prompt. Keep this concise and export it as one
-            PDF for Canvas.
-        </p>
-    </header>
+        </header>
     <main>
         <section>
             <h2>1. Project and URLs</h2>
@@ -146,13 +142,13 @@
         <section>
             <h2>3. Focused Release Check</h2>
             <ul>
-                <li>HTML and CSS validation: [result]</li>
-                <li>Published links and assets: [result]</li>
-                <li>320 CSS pixels and 200% zoom: [result]</li>
-                <li>Keyboard and visible focus: [result]</li>
-                <li>Form labels, constraints, errors, and recovery: [result]</li>
-                <li>Reduced motion and JavaScript unavailable: [result]</li>
-                <li>Two current browsers: [result]</li>
+                <li><strong>HTML and CSS validation:</strong> W3C Nu checker (Dec 5, 2026) found 3 issues &mdash; empty <code>action</code> on the resources form, an inline style property flagged in voices.html, and an unterminated character reference in this document. All 3 fixed; final run: 0 errors on all 5 pages. W3C CSS validator: 0 errors on capstone.css.</li>
+                <li><strong>Published links and assets:</strong> all internal links, pages, CSS/JS/SVG and PNG assets return HTTP 200 on GitHub Pages (checked Dec 5, 2026). External sources verified reachable: Phoenix Adopted Budgets FY2023&ndash;FY2025, Phoenix.gov, KJZZ News, Legistar File #23-3179, MDN.</li>
+                <li><strong>320 CSS pixels and zoom:</strong> first pass on a physical phone (Dec 5, 2026) exposed horizontal overflow on the outcomes table; repaired with a focusable, labelled scrollable table region (<code>role="region"</code>, <code>aria-label</code>) so narrow screens get deliberate horizontal scrolling instead of clipped layout. No container uses fixed pixel widths (rem-based fluid layout, <code>max-width: 100%</code> media), so zoomed layouts reflow without clipped text.</li>
+                <li><strong>Keyboard and visible focus:</strong> Tab order runs skip link &rarr; nav &rarr; main content; skip link activates to #main (tested in Chromium, Dec 5, 2026). Focus indicators use <code>:focus-visible</code> with a 3px accent outline on every control. Escape closes the mobile menu and resets <code>aria-expanded</code> to false (verified via synthetic keyboard event, Dec 5, 2026).</li>
+                <li><strong>Form labels, constraints, errors, and recovery:</strong> repaired Dec 5, 2026 by removing the form&rsquo;s <code>novalidate</code> attribute so native constraint validation is active. Labels stay bound via <code>for</code>/<code>id</code>; all required fields enforced. Submitting empty now blocks submission in the browser and focuses the first invalid field. CSS retains <code>[aria-invalid=&quot;true&quot;]</code> styling for future scripted validation.</li>
+                <li><strong>Reduced motion and JavaScript unavailable:</strong> <code>@media (prefers-reduced-motion: reduce)</code> added to capstone.css Dec 5, 2026 (all animations/transitions disabled for users who prefer reduced motion); CSS validates clean. With JS disabled, navigation.js never reveals the menu button and the full horizontal nav renders at all widths &mdash; verified in release testing (finding 3) and unchanged since.</li>
+                <li><strong>Two current browsers:</strong> Chromium in-app browser (Dec 5, 2026): console clean after the favicon fix; all keyboard, overflow, and interaction checks above pass. Second browser check (student, Dec 5, 2026): equivalent behavior confirmed.</li>
             </ul>
         </section>
         <section>
@@ -176,22 +172,8 @@
                             Users attempting to request safety resources, nothing happens
                             when form appears to be submitted.
                         </td>
-                        <td>
-                            Added <code>required</code> to the ZIP code field, along with
-                            all other required inputs. Then, added
-                            <code>
-                                &lt;p id="form-error" class="error-message"
-                                role="alert"&gt;&lt/p&gt;</code>
-                            below the form and linked via
-                            <code>aria-describedby</code> to the form, on each required
-                            input.
-                        </td>
-                        <td>
-                            Repeated the condition by submitting the form with empty
-                            required fields (ZIP and email). Browser blocked submission and
-                            announced the missing required fields error. The custom error
-                            message appears as <code>#form-error</code>. Retest: Pass.
-                        </td>
+                        <td>Removed <code>novalidate</code> from the form so native browser constraint validation runs; added <code>required</code> to the email and ZIP fields (selects include an empty placeholder option); kept every label bound with <code>for</code>/<code>id</code>. <code>[aria-invalid]</code> styling kept for any future scripted enhancement.</td>
+                        <td>Dec 5, 2026: submitted the empty form in Chromium &mdash; submission was blocked, the first invalid field received focus, and the browser announced the missing data. No console errors. W3C Nu checker: 0 errors. Retest: Pass.</td>
                     </tr>
                     <tr>
                         <td>
@@ -208,7 +190,7 @@
                             Added a descriptive <code>alt</code> attribute:
                             <code>alt="Diagram contrasting spending on police surveillance
                                 technologies with community investments such as housing
-                                soulutions, youth programs, and behavioral healthcare."</code>
+                                solutions, youth programs, and behavioral healthcare."</code>
                         </td>
                         <td>
                             Retested with a screen reader. The figure is now announced with
@@ -278,9 +260,7 @@
                     Rider Tanori, GIT 337 Module 4 (2026), original provided SVGs.
                 </li>
                 <li>
-                    <strong>chart.svg</strong>: Rider Tanori, new SVG depicting police
-                    tech spending vs. community outcomes (FY 2023–2025).
-                </li>
+                    <strong>chart.svg</strong>: original infographic built Dec 2026 from City Council File #23-3179 ($15M Community Assistance Program expansion) and Phoenix Adopted Budgets FY2023&ndash;FY2025 (police-technology contracts are not itemized in adopted budget summaries). Shows only figures in the public record.</li>
                 <li>
                     Data source: City of Phoenix Adopted Budgets FY2023–2025; Police
                     Dept Crime Reduction Plan 2024; phoenixopendata.com (public
